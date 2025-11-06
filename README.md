@@ -1,4 +1,4 @@
-# Coding Assignments
+# ⚙️ Coding Assignments
 
 This repository contains **coding exercises, algorithm challenges,**  
 and practice scripts written during my bootcamp and self-study.
